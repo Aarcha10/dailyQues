@@ -14,4 +14,6 @@ int main()
     printf("Average = %.2f", avg);
 
     return 0;
+
+    // This program calculates the average of three numbers and prints the result.
 }
